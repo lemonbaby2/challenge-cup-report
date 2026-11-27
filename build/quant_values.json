@@ -1,0 +1,12 @@
+{
+ "sample": "corn_rust_2.jpg",
+ "box_ratio": 0.9839,
+ "pixel_ratio": 0.2348,
+ "dets": [
+  {
+   "cls": "common_rust（普通锈病）",
+   "conf": 0.822
+  }
+ ],
+ "pages": 13
+}
