@@ -56,3 +56,13 @@ PDF 由 WPS COM 调用更新目录域后导出，导出前请确保终稿路径�
 - `GitCode资源包/`、`GitHub案例/`、`全国AI项目素材包/`（外部开源素材）
 - `答辩PPT模板_可编辑稿_压缩包/`（第三方商业模板）
 - 各阶段旧版 docx / PDF 与排版预览稿
+
+---
+
+## 相关仓库
+
+| 仓库 | 用途 |
+|---|---|
+| [lemonbaby2/agri-smart-platform](https://github.com/lemonbaby2/agri-smart-platform) | 报告对应的智慧农业平台源码；安装包与 APK 在其 Releases 页 |
+| [lemonbaby2/agri-entry](https://github.com/lemonbaby2/agri-entry) | 手机/微信分享用的无参数永久跳转入口 |
+| [lemonbaby2/zhinongbao-agri-data-book](https://github.com/lemonbaby2/zhinongbao-agri-data-book) | 智农宝数据手册与阅读器 |
